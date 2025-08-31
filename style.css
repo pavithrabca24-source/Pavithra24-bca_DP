@@ -1,0 +1,59 @@
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>College Student Profile</title>
+
+  <style>
+
+    /* 🎨 CSS styling starts here */
+
+    body {
+
+      background: linear-gradient(to right, #d3cce3, #e9e4f0);
+
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+      margin: 0;
+
+      padding: 0;
+
+    }
+
+    .container {
+
+      max-width: 700px;
+
+      background-color: #ffffff;
+
+      margin: 50px auto;
+
+      padding: 30px;
+
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+
+      border-radius: 15px;
+
+    }
+
+    .header {
+
+      text-align: center;
+
+      background-color: #4a47a3;
+
+      padding: 20px;
+
+      color: white;
+
+      border-radius: 10px 10px 0 0;
+
+    }
+
+    /* ... and more styles ... */
+
+  </style>
+
+</head>
